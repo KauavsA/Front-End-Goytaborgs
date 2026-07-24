@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goytaborgs Login</title>
+    <link rel="shortcut icon" href="imagens/indiofavicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="body">
+    <div class="TelaFundo">
+    <div class="base">
+        <div class="parteAcima">
+            <button type="button" class="claro" id="noturno">
+                <i class="fas fa-moon" id="luaIcone"></i>
+            </button>
+        </div>
+            <div class="tela telaLogin">
+                <form class="formulario">
+                    <h1 class="info">Login Goytaborgs</h1>
+                    <button type="button" class="alternar" id="botaoC">ou Cadastrar-se</button>
+                    <label class="input">
+                        <input placeholder="E-mail" type="email" class="input-input" required>
+                        <i class="fa-solid fa-envelope"></i>
+                    </label>
+                    <label class="input">
+                        <input placeholder="Senha" type="password" class="input-input" required>
+                        <i class="fas fa-lock"></i>
+                    </label>       
+                    <button type="submit" class="botao">LOGIN</button>
+                </form>
+            </div>
+            <div class=" tela telaCadastro">    
+            <form class="formulario">
+                <h1 class="info">Cadastro Goytaborgs</h1>
+                <button type="button" class="alternar" id="botaoL">ou Logar</button>
+                <label class="input">
+                    <input placeholder="Usuário" type="text" class="input-input" required>
+                    <i class="fas fa-user"></i>
+                </label>
+                <label class="input">
+                    <input placeholder="E-mail" type="email" class="input-input" required>
+                    <i class="fas fa-envelope"></i>
+                </label>
+                <label class="input">
+                    <input placeholder="Senha" type="password" class="input-input" required>
+                    <i class="fas fa-lock"></i>
+                </label>              
+                <div>
+                    <button type="submit" class="botao">CADASTRO</button>
+                </div>     
+            </form>
+
+            
+            </div>
+    <div class="parteAbaixo"></div>
+    </div>
+    </div>
+    <script src="script.js"></script>    
+</body>
+</html>

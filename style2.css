@@ -1,0 +1,199 @@
+body {
+    overflow-y: hidden;
+}
+.fto {
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    min-height: 100vh;       
+    background-image: url(imagens/indio.png);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;   
+}
+.tela {
+    border: 2px solid rgb(0, 0, 0);
+    display: flex;
+    flex-direction: row;
+    border-radius: 32px;
+    overflow: hidden;
+    justify-content: space-between;
+    width: 100%;
+    height: 95vh;
+    backdrop-filter: blur(12px);
+}
+.parteEsquerda {
+    background-color: rgba(0, 255, 47, 0.3);
+    width: 24vw;
+    height: 100%;
+    padding: 2% 1% 0% 2%;
+    border-right: 1px solid black;
+}
+.dadospersona {
+    display: flex;
+    flex-direction: row;
+    background-image: linear-gradient(to left, rgba(67, 211, 0, 0.3), rgba(207, 214, 0, 0.3));
+    border-radius: 20px;
+    justify-content: space-around;
+    align-items: center;
+}
+.fotoUsuario {
+    border: 2px solid rgb(21, 56, 21);
+    background-color: black;
+    border-radius: 100%;
+    width: 60px;
+    height: 60px;
+    justify-content: center;
+    align-items: center;
+}
+.parteDireita {
+    background-color: rgba(0, 255, 85, 0.3);
+    width: 73vw;
+    height: 100%;
+    padding: 2% 0% 1% 2%;
+    overflow: hidden;  
+}
+.parteAcimaD {
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;
+    height: 10%;
+    width: 97%;
+}
+#noturno {
+   border-radius: 50px;
+   margin: 10px;
+   width: 50px;
+   height: 50px;
+   border-style: hidden;
+   background-color: rgb(140, 140, 223);
+}
+#noturno:hover{
+    opacity: 40%;
+}
+.Equipes {
+    background-color: rgba(255, 179, 0, 0.15);
+    border-radius: 30px;
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+}
+.Equipes h2 {
+    padding: 0px 30px;
+}
+.Tribos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+    background-color: rgba(164, 81, 17, 0.2);
+    border-radius: 30px;
+    font-size: 25px;
+    height: 90px;
+    width: 210px;  
+    cursor: pointer;
+    transition: all 300ms ease;
+    border: hidden;
+}
+.Tribos:hover {
+    background-color: rgba(164, 81, 17, 0.4);   
+}
+.GruposTribo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.baseAcima {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.inscricao{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30vw;
+    height: 15vw;
+    border: 2px solid rgb(19, 161, 0);
+    border-radius: 30px;
+    background-color: rgba(0, 142, 17, 0.25);
+    margin: 6px;
+    overflow: hidden;
+}
+.blocoT {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.nomeRob {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 142, 17, 0.6);
+    height: 50px;
+    width:100%;
+}
+
+h1, h2, h3, .Tribos {
+    color: rgb(1, 15, 3);
+}
+
+
+.fotoRob {
+    background-image: url(imagens/indio.png);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;   
+}
+
+
+
+@keyframes teladia {
+  0% {
+    background-color: rgb(0, 0, 0); 
+  }
+  25% {
+    background-color: rgb(64, 64, 64);   
+  }
+  50% {
+    background-color: rgb(128, 128, 128); 
+  }
+  75% {
+    background-color: rgb(192, 192, 192); 
+  }
+  100% {
+    background-color: rgb(255, 255, 255); 
+  }
+}
+
+@keyframes telanoite {
+  0% {
+    background-color: rgb(255, 255, 255);
+  }
+  25% {
+    background-color: rgb(192, 192, 192);
+  }
+  50% {
+    background-color: rgb(128, 128, 128); 
+  }
+  75% {
+    background-color: rgb(64, 64, 64);
+  }
+  100% {
+    background-color: rgb(0, 0, 0);
+  }
+}

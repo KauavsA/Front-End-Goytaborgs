@@ -1,0 +1,241 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    min-height: 100vh;       
+    background-image: radial-gradient(ellipse, rgb(4, 114, 15), rgb(116, 190, 71), rgb(0, 189, 6));
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -5;
+}
+
+.TelaFundo {
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    min-height: 100vh;       
+    background-image: url(imagens/indio.png);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;   
+}
+#noturno {
+   border-radius: 30px;
+   margin: 10px;
+   width: 30px;
+   height: 30px;
+   border-style: hidden;
+   background-color: rgb(140, 140, 223);
+}
+#noturno:hover{
+    opacity: 40%;
+}
+.info {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgba(0, 0, 0, 0.8);
+    font-size: calc(6px + 1.5vw);
+    border-radius: 20px;
+    background-image: linear-gradient(to left, rgba(0, 0, 0, 0.1),rgba(163, 144, 0, 0.1));
+    padding: 0px 20px 5px 20px;
+}
+.telaCadastro .info {
+    font-size: 30px;
+}
+.parteAcima {
+    background-color: rgb(174, 8, 8);
+    height: 8vh;
+    flex-shrink: 0;
+}
+.parteAbaixo {
+    background-color: rgb(0, 28, 11);
+    height: 5vh;
+}
+.base {
+    border-radius: 32px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.tela {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50vw;
+    height: 40vh;
+}
+.telaLogin {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom left, rgba(42, 199, 27, 0.8), rgba(228, 0, 0, 0.8));
+    backdrop-filter: blur(7px);
+}
+.telaCadastro{
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom left, rgba(228, 0, 0, 0.8),rgba(42, 199, 27, 0.8));
+    backdrop-filter: blur(7px);
+}
+.formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: sans-serif;
+    justify-content: center;
+    width: 60%;
+}
+.formulario .input {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 35px;
+    width:240px;
+    border-radius: 16px;
+    margin: 6px 0;
+    padding: 0 10px;
+    background-color: rgba(218, 248, 207, 0.6);
+}
+.formulario .input-input {
+    width: 85%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+}
+.formulario button {
+font-family: 'Black Ops One', system-ui, sans-serif;
+
+}
+
+.formulario .botao{
+    height: 40px;
+    width: 150px;
+    border-radius: 10px;  
+    align-self: center;
+    cursor: pointer;
+    background-color: rgba(30, 50, 23, 0.6);
+    color: rgba(134, 255, 148); 
+    border: 1px solid rgba(30, 50, 23, 0.6);
+    transition: all 150ms ease;
+}
+.formulario .alternar{
+    height: 20px;
+    padding: 0px 10px 5px 10px;
+    margin-top: 10px;
+    border-radius: 10px;  
+    align-self: center;
+    cursor: pointer;
+    background-color: rgba(50, 23, 23, 0.6);
+    color: beige;
+    border: 1px solid rgba(50, 23, 23, 0.6);
+    transition: all 150ms ease;
+}
+    .botao:hover {
+        background-color:rgba(134, 255, 148, 0.2); 
+        border: 1px solid rgba(134, 255, 148, 0.2);
+        color: rgb(30, 50, 23);
+    }
+    .alternar:hover {
+        background-color:rgba(245, 245, 220, 0.2); 
+        border: 1px solid rgba(245, 245, 220, 0.2); 
+        color: rgba(50, 23, 23);
+    }
+i {
+    color: rgb(7, 95, 12);
+    opacity: 0.7;
+}
+
+
+
+
+
+
+/* Key frames abaixo  */
+
+
+
+
+
+
+@keyframes transicao1 {
+    from {
+    background-image: linear-gradient(to bottom left, rgba(42, 199, 27, 0.8), rgba(228, 0, 0, 0.8));  
+    }
+    25% {
+    background-image: linear-gradient(to bottom left, rgba(42, 199, 27, 0.8),rgba(135, 100, 14, 0.8),rgba(135, 100, 14, 0.8), rgba(228, 0, 0, 0.8));  
+    }
+    50% {
+        background-image:linear-gradient(to bottom left, rgba(135, 100, 14, 0.8),rgba(135, 100, 14, 0.8));
+    }
+    75% {
+    background-image: linear-gradient(to bottom left,rgba(228, 0, 0, 0.8) ,rgba(135, 100, 14, 0.8),rgba(135, 100, 14, 0.8), rgba(42, 199, 27, 0.8));
+    }
+    to {
+    background-image: linear-gradient(to bottom left,rgba(228, 0, 0, 0.8), rgba(42, 199, 27, 0.8));
+    }
+}
+
+@keyframes transicao2 {
+    from {
+    background-image: linear-gradient(to bottom left,rgba(228, 0, 0, 0.8), rgba(42, 199, 27, 0.8));
+    }
+    25% {
+    background-image: linear-gradient(to bottom left,rgba(228, 0, 0, 0.8) ,rgba(135, 100, 14, 0.8),rgba(135, 100, 14, 0.8), rgba(42, 199, 27, 0.8));
+    }
+    50% {
+        background-image:linear-gradient(to bottom left, rgba(135, 100, 14, 0.8),rgba(135, 100, 14, 0.8));
+    }
+    75% {
+    background-image: linear-gradient(to bottom left, rgba(42, 199, 27, 0.8),rgba(135, 100, 14, 0.8),rgba(135, 100, 14, 0.8), rgba(228, 0, 0, 0.8));  
+    }
+    to {
+    background-image: linear-gradient(to bottom left, rgba(42, 199, 27, 0.8), rgba(228, 0, 0, 0.8));  
+    }
+}
+
+@keyframes telanoite {
+    from {
+        background-image: radial-gradient(ellipse, rgb(2, 64, 8), rgb(116, 190, 71), rgb(0, 189, 6));
+    }
+    25%{
+        background-image: radial-gradient(ellipse, rgb(1, 51, 6), rgb(93, 152, 57), rgb(1, 158, 6));}
+    50%{
+        background-image: radial-gradient(ellipse, rgb(1, 38, 5), rgb(69, 113, 42), rgb(1, 127, 7));}
+    75%{
+        background-image: radial-gradient(ellipse, rgb(0, 25, 4), rgb(46, 75, 28), rgb(1, 95, 7));}
+    to {
+        background-image: radial-gradient(ellipse, rgb(0, 12, 2), rgb(22, 36, 13), rgb(2, 64, 8));
+    }
+}
+
+@keyframes teladia {
+    from {
+    background-image: radial-gradient(ellipse, rgb(0, 12, 2), rgb(22, 36, 13), rgb(2, 64, 8));
+}
+25%{
+    background-image: radial-gradient(ellipse, rgb(0, 25, 4), rgb(46, 75, 28), rgb(1, 95, 7));
+}
+50%{
+    background-image: radial-gradient(ellipse, rgb(1, 38, 5), rgb(69, 113, 42), rgb(1, 127, 7));
+}
+75%{
+    background-image: radial-gradient(ellipse, rgb(1, 51, 6), rgb(93, 152, 57), rgb(1, 158, 6));
+}
+to {
+    background-image: radial-gradient(ellipse, rgb(2, 64, 8), rgb(116, 190, 71), rgb(0, 189, 6));
+}
+
+}
