@@ -50,14 +50,9 @@ if (formsLogin) {
     });
 }
 
-// 3. Intercepta o envio do formulário de Cadastro
 if (formsCadastro) {
     formsCadastro.addEventListener('submit', function(evento) {
-        evento.preventDefault(); // Impede o recarregamento padrão da página
-        
-        console.log("Cadastro realizado! Redirecionando...");
-        
-        // Redireciona para a página principal/interna
+        evento.preventDefault();
         window.location.href = 'site+goytaborgs.html';
     });
 }
